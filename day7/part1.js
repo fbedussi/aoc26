@@ -37,8 +37,8 @@ function followInstruction(id) {
     throw new Error('Unimpelmented case')
 }
 
-const result = followInstruction('SHOVEL').join(',')
-// const result = followInstruction('X').join(',')
+followInstruction('SHOVEL').join(',')
+const result = followInstruction('BT').join(',')
 
 console.log('result', result)
 const expected = testData ? '10185,13797' : '17517,15487'
